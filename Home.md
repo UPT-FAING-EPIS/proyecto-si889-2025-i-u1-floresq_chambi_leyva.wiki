@@ -6,7 +6,7 @@
 
 ---
 
-# 🚀 Proyecto: Aplicación de Monitoreo de Repositorios Académicos en GitHub: Tendencias en Desarrollo y Gestión de Proyectos de los Estudiantes en la Facultad de Ingeniería de Sistemas
+# 🚀 Proyecto: Desarrollo de un Sistema de Conversión y Organización de Documentos Técnicos en Markdown con Estructuración Automática y Control de Versiones para los estudiantes en la facultad de Ingeniería de Sistemas
 
 ---
 
