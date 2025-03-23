@@ -18,8 +18,8 @@ En la Facultad de Ingeniería de Sistemas, la documentación técnica juega un p
 ---
 
 ## 📌 **¿Qué encontrarás en esta Wiki?**
-- 📖 **[Índice 01 FD01](0.-INDICE-FD01)** - Mapa general de la documentación FD01.
-- 📖 **[Índice 02 FD02](0.-INDICE-FD02)** - Mapa general de la documentación FD02.
+- 📖 **[Índice FD01](0.-INDICE-FD01)** - Mapa general de la documentación FD01.
+- 📖 **[Índice FD02](0.-INDICE-FD02)** - Mapa general de la documentación FD02.
 - 📝 **[Introducción](1.-Introducción)** - Conceptos clave del proyecto.
 - 🔍 **[Vista General del Producto](4.-Vista-General-del-Producto)** - Objetivos y funcionalidades.
 - 🛠️ [Repositorio](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u1-floresq_chambi_leyva.git) - Enlace al código fuente del proyecto.
