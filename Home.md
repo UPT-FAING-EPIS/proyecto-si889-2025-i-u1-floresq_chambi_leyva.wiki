@@ -14,6 +14,11 @@
 
 En la Facultad de Ingeniería de Sistemas, la documentación técnica juega un papel crucial en la enseñanza y el desarrollo de proyectos académicos. Actualmente, los estudiantes y docentes utilizan múltiples formatos de documentos, como Word, PDF, HTML y TXT, lo que dificulta la estandarización y estructuración de la información. La falta de un formato unificado y herramientas eficientes para la conversión y organización de documentos genera problemas de accesibilidad, pérdida de versiones previas y dificultades en la gestión colaborativa.
 
+---
+
+# 🚀 Roadmap:
+
+![Green Corporate Financial Roadmap Presentation](https://github.com/user-attachments/assets/c20e64eb-3446-4d7f-89a3-59e6ace4898d)
 
 ---
 
