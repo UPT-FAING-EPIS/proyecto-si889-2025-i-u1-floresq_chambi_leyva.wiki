@@ -18,7 +18,7 @@ En la Facultad de Ingeniería de Sistemas, la documentación técnica juega un p
 
 # 🚀 Roadmap:
 
-![Green Corporate Financial Roadmap Presentation](https://github.com/user-attachments/assets/c20e64eb-3446-4d7f-89a3-59e6ace4898d)
+![Green Corporate Financial Roadmap Presentation](https://github.com/user-attachments/assets/968a5385-1c82-4053-b0c9-97faa4567f01)
 
 ---
 
